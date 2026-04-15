@@ -1,0 +1,82 @@
+{
+  "common": {
+    "home": "Accueil",
+    "news": "Actualités",
+    "events": "Événements",
+    "courses": "Formations",
+    "about": "À propos",
+    "contact": "Contact",
+    "admin": "Administration",
+    "dashboard": "Tableau de bord",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "search": "Rechercher",
+    "readMore": "Lire plus",
+    "register": "S'inscrire",
+    "learnMore": "En savoir plus"
+  },
+  "home": {
+    "welcome": "Bienvenue à l'Université",
+    "subtitle": "Excellence académique et innovation",
+    "latestNews": "Dernières Actualités",
+    "upcomingEvents": "Événements à venir",
+    "ourCourses": "Nos Formations",
+    "viewAll": "Voir tout"
+  },
+  "news": {
+    "title": "Actualités Universitaires",
+    "noNews": "Aucune actualité disponible",
+    "publishedOn": "Publié le"
+  },
+  "events": {
+    "title": "Événements Universitaires",
+    "noEvents": "Aucun événement à venir",
+    "date": "Date",
+    "location": "Lieu",
+    "from": "Du",
+    "to": "Au"
+  },
+  "courses": {
+    "title": "Nos Formations",
+    "noCourses": "Aucune formation disponible",
+    "duration": "Durée",
+    "level": "Niveau",
+    "undergraduate": "Licence",
+    "graduate": "Master",
+    "doctorate": "Doctorat"
+  },
+  "about": {
+    "title": "À propos de notre Université",
+    "description": "Notre université s'engage à fournir une éducation de qualité et à promouvoir la recherche et l'innovation.",
+    "mission": "Notre Mission",
+    "vision": "Notre Vision",
+    "values": "Nos Valeurs"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Nom complet",
+    "email": "Adresse email",
+    "subject": "Sujet",
+    "message": "Votre message",
+    "send": "Envoyer",
+    "success": "Message envoyé avec succès",
+    "error": "Erreur lors de l'envoi"
+  },
+  "admin": {
+    "welcome": "Panneau d'administration",
+    "manageNews": "Gérer les actualités",
+    "manageEvents": "Gérer les événements",
+    "manageCourses": "Gérer les formations",
+    "addNew": "Ajouter nouveau",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "publish": "Publier",
+    "unpublish": "Dépublier",
+    "save": "Enregistrer",
+    "cancel": "Annuler"
+  },
+  "footer": {
+    "rights": "Tous droits réservés",
+    "university": "Université"
+  }
+}
