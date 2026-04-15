@@ -1,0 +1,82 @@
+{
+  "common": {
+    "home": "Home",
+    "news": "News",
+    "events": "Events",
+    "courses": "Courses",
+    "about": "About",
+    "contact": "Contact",
+    "admin": "Administration",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "logout": "Logout",
+    "search": "Search",
+    "readMore": "Read more",
+    "register": "Register",
+    "learnMore": "Learn more"
+  },
+  "home": {
+    "welcome": "Welcome to the University",
+    "subtitle": "Academic Excellence and Innovation",
+    "latestNews": "Latest News",
+    "upcomingEvents": "Upcoming Events",
+    "ourCourses": "Our Courses",
+    "viewAll": "View all"
+  },
+  "news": {
+    "title": "University News",
+    "noNews": "No news available",
+    "publishedOn": "Published on"
+  },
+  "events": {
+    "title": "University Events",
+    "noEvents": "No upcoming events",
+    "date": "Date",
+    "location": "Location",
+    "from": "From",
+    "to": "To"
+  },
+  "courses": {
+    "title": "Our Courses",
+    "noCourses": "No courses available",
+    "duration": "Duration",
+    "level": "Level",
+    "undergraduate": "Bachelor",
+    "graduate": "Master",
+    "doctorate": "Doctorate"
+  },
+  "about": {
+    "title": "About Our University",
+    "description": "Our university is committed to providing quality education and promoting research and innovation.",
+    "mission": "Our Mission",
+    "vision": "Our Vision",
+    "values": "Our Values"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Full name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Your message",
+    "send": "Send",
+    "success": "Message sent successfully",
+    "error": "Error sending message"
+  },
+  "admin": {
+    "welcome": "Admin Dashboard",
+    "manageNews": "Manage News",
+    "manageEvents": "Manage Events",
+    "manageCourses": "Manage Courses",
+    "addNew": "Add new",
+    "edit": "Edit",
+    "delete": "Delete",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "university": "University"
+  }
+}
